@@ -19,8 +19,8 @@ LayerTechnologyBackendPython, FlaskDatabaseSQLite via Flask-SQLAlchemyFrontendJi
 
 🚀 Getting Started
 1. Clone the repository
-bashgit clone https://github.com/YOUR_USERNAME/Personal_Habit_Tracker.git
-cd Personal_Habit_Tracker
+bashgit clone https://github.com/Nauman804/Personal-Habit-Tracker.git
+cd Personal-Habit-Tracker
 2. Install dependencies
 bashpip install -r requirements.txt
 3. Run the app
@@ -28,8 +28,11 @@ bashpython app.py
 4. Open in browser
 http://127.0.0.1:5000
 
+
+
 📁 Project Structure
-Personal_Habit_Tracker/
+
+Personal-Habit-Tracker/
 ├── app.py                  # Main Flask app & all routes
 ├── config.py               # App configuration
 ├── extensions.py           # SQLAlchemy instance
@@ -53,17 +56,19 @@ Personal_Habit_Tracker/
 ├── data/                   # SQLite database (auto-created)
 └── logs/                   # App logs (auto-created)
 
+
+
 📦 Requirements
 Flask>=3.0.0
 Flask-SQLAlchemy>=3.1.1
 SQLAlchemy>=2.0.0
 reportlab>=4.0.0
 
-📤 API Endpoints
+
+
+ API Endpoints
 MethodEndpointDescriptionGET/DashboardGET/historyAll past check-insGET/analyticsAnalytics pageGET/insightsCoaching insightsPOST/api/checkinSave a check-inGET/api/analytics/summaryAnalytics JSON dataGET/export/csvExport data as CSVGET/export/pdfExport report as PDF
+
 
 🙌 Contributing
 Pull requests are welcome! For major changes, please open an issue first to discuss what you'd like to change.
-
-📄 License
-This project is open source and available under the MIT License.
